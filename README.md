@@ -1,6 +1,6 @@
 # Target Retail Sales Performance & Omnichannel Dashboard (2024–2025)
 
-![Target Sales Dashboard](Target Sales Dashboard.png)
+Target Sales Dashboard.png
 
 📄 **[View Full Executive Sales Report (PDF)](target_sales_report.pdf)**
 
